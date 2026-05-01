@@ -1,0 +1,39 @@
+# Python
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.venv/
+**/venv/
+**/*.egg-info/
+
+# Node
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+**/npm-debug.log*
+
+# Local secrets / env
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Git / CI
+.git/
+.github/
+
+# Docs / dev-only
+docs/
+infra/
+docker-compose.yml
+*.sqlite
+*.db
+postgres-data/

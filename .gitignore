@@ -1,0 +1,42 @@
+# env
+.env
+.env.local
+.env.*.local
+*.env
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# node
+node_modules/
+dist/
+build/
+.vite/
+*.log
+npm-debug.log*
+
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# data
+*.sqlite
+*.db
+postgres-data/
+uploads/
+
+# alembic local override
+alembic.ini.local
