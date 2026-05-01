@@ -10,7 +10,7 @@ export default function Settings() {
     mutationFn: () => api.get<any[]>("/api/calendar/preview-import"),
   });
   const commit = useMutation({
-    mutationFn: (rows: any[]) => api.post("/api/calendar/commit-import", rows),
+    mutationFn: (rows: any[]) => api.post<{ created: number }>("/api/calendar/commit-import", rows),
     onSuccess: () => qc.invalidateQueries({ queryKey: ["walks"] }),
   });
 
@@ -76,7 +76,7 @@ export default function Settings() {
             <button className="btn-primary" onClick={() => commit.mutate(importPreview.data)} disabled={commit.isPending}>
               {commit.isPending ? "Saving…" : `Confirm & import ${importPreview.data.length} walks`}
             </button>
-            {commit.data && <div className="text-sm text-emerald-700">Imported {(commit.data as any).created} walks.</div>}
+            {commit.data && <div className="text-sm text-emerald-700">Imported {commit.data.created} walks.</div>}
           </div>
         )}
       </div>
