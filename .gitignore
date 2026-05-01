@@ -25,6 +25,7 @@ build/
 .vite/
 *.log
 npm-debug.log*
+*.tsbuildinfo
 
 # editors
 .vscode/
